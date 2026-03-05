@@ -1,0 +1,26 @@
+{
+    "version": "v2",
+    "source": "onboarding_call",
+    "business_hours": "08:00-17:00",
+    "time_zone": "EST",
+    "emergency_types": [
+        "sprinkler emergency"
+    ],
+    "routing_rules": {
+        "emergency": "transfer_to_technician",
+        "inspection": "collect_details",
+        "sprinkler_emergency": "transfer_phone_tree"
+    },
+    "transfer_timeout_seconds": 60,
+    "integration_rules": [
+        "never_create_sprinkler_jobs_in_servicetrade"
+    ],
+    "questions_or_unknowns": [],
+    "change_log": [
+        "Added business hours",
+        "Added time zone",
+        "Updated emergency routing to phone tree",
+        "Added transfer timeout",
+        "Added ServiceTrade constraint"
+    ]
+}

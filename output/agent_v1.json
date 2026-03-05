@@ -1,0 +1,20 @@
+{
+    "version": "v1",
+    "source": "demo_call",
+    "business_hours": null,
+    "time_zone": null,
+    "emergency_types": [
+        "sprinkler emergency"
+    ],
+    "routing_rules": {
+        "emergency": "transfer_to_technician",
+        "inspection": "collect_details"
+    },
+    "transfer_timeout_seconds": null,
+    "integration_rules": [],
+    "questions_or_unknowns": [
+        "Business hours not specified",
+        "Transfer timeout not specified",
+        "Time zone not specified"
+    ]
+}

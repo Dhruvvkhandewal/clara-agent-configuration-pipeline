@@ -1,0 +1,7 @@
+Business hours: 8 AM – 5 PM EST
+
+Emergency sprinkler calls go to phone tree.
+
+Transfer timeout: 60 seconds.
+
+Never create sprinkler jobs in ServiceTrade.

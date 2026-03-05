@@ -1,0 +1,9 @@
+Client runs a fire protection company.
+
+They receive sprinkler emergency calls.
+
+Inspection calls are not urgent.
+
+Emergency calls should be transferred to technician.
+
+After hours emergency calls should still be transferred.
